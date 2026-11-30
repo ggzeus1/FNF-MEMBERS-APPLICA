@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FNF - Application</title>
+<style>
+:root{--g1:#8a8d91;--g2:#5c5f63;--tx:#e8e9ea;--ac:#b4b7bb}
+*{box-sizing:border-box;margin:0}
+body{font-family:'Segoe UI',Arial,sans-serif;color:var(--tx);min-height:100vh;background:linear-gradient(135deg,#0a0a0b 0%,#2a2c2f 30%,#5c5f63 50%,#1a1b1d 70%,#050506 100%) fixed}
+header{display:flex;justify-content:space-between;align-items:center;padding:14px 28px;background:linear-gradient(90deg,rgba(10,10,11,.95),rgba(60,63,67,.85));border-bottom:1px solid var(--g1);position:sticky;top:0;z-index:5}
+.logo img{height:44px;width:auto}
+.server{font-size:1.4rem;font-weight:800;letter-spacing:4px;color:#fff}
+main{max-width:720px;margin:36px auto;padding:0 16px}
+.card{background:rgba(12,12,14,.82);border:1px solid var(--g2);border-radius:16px;padding:28px;box-shadow:0 0 40px rgba(0,0,0,.7)}
+h1{text-align:center;letter-spacing:5px;text-transform:uppercase;font-size:1.6rem;margin-bottom:6px}
+.sub{text-align:center;color:var(--ac);margin-bottom:24px;font-size:.9rem}
+label{display:block;margin:16px 0 6px;font-weight:600;color:var(--ac);font-size:.9rem}
+input,select,textarea{width:100%;padding:12px;border-radius:8px;border:1px solid var(--g2);background:rgba(30,31,34,.9);color:var(--tx);font-size:1rem;outline:none}
+input:focus,select:focus,textarea:focus{border-color:#fff;box-shadow:0 0 10px rgba(180,183,187,.4)}
+button{position:relative;overflow:hidden;width:100%;margin-top:28px;padding:16px;border:1px solid #fff;border-radius:10px;font-size:1.15rem;font-weight:800;letter-spacing:4px;text-transform:uppercase;color:#fff;cursor:pointer;background:linear-gradient(135deg,#3a3c40,#8a8d91,#3a3c40);background-size:200% 200%;transition:.3s;animation:flow 4s ease infinite}
+button::after{content:"";position:absolute;top:0;left:-100%;width:60%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);transition:.6s}
+button:hover::after{left:140%}
+button:hover{transform:translateY(-3px);box-shadow:0 8px 28px rgba(200,203,207,.35)}
+@keyframes flow{50%{background-position:100% 100%}}
+footer{text-align:center;color:var(--g1);font-size:.8rem;padding:20px}
+</style>
+</head>
+<body>
+<header>
+<div class="logo"><img src="logo.png" alt="FNF" onerror="this.outerHTML='<b style=&quot;font-size:1.6rem;letter-spacing:3px&quot;>FNF</b>'"></div>
+<div class="server">FNF</div>
+</header>
+<main>
+<div class="card">
+<h1>Application</h1>
+<p class="sub">Fill out every field honestly. Incomplete applications will be rejected.</p>
+<form action="https://formsubmit.co/denizabi295@gmail.com" method="POST" enctype="multipart/form-data">
+<input type="hidden" name="_subject" value="New FNF Application">
+<input type="hidden" name="_captcha" value="true">
+<input type="hidden" name="_template" value="table">
+<label>Your Gmail Account</label>
+<input type="email" name="Applicant Gmail" placeholder="example@gmail.com" required>
+<label>Name</label>
+<input type="text" name="Name" placeholder="Your name" required>
+<label>Age</label>
+<input type="number" name="Age" min="10" max="99" placeholder="Your age" required>
+<label>Discord ID</label>
+<input type="text" name="Discord ID" placeholder="username or 123456789012345678" required>
+<label>Roblox Profile Link(s)</label>
+<textarea name="Roblox Profile Links" rows="3" placeholder="https://www.roblox.com/users/..." required></textarea>
+<label>Aim Level (out of 10)</label>
+<select name="Aim Level" required>
+<option value="" disabled selected>Select your aim level</option>
+<option>1/10</option><option>2/10</option><option>3/10</option><option>4/10</option><option>5/10</option><option>6/10</option><option>7/10</option><option>8/10</option><option>9/10</option><option>10/10</option>
+</select>
+<label>How many years have you been playing?</label>
+<input type="number" name="Years Playing" min="0" max="30" step="0.5" placeholder="e.g. 3" required>
+<label>Police XP Screenshot</label>
+<input type="file" name="attachment" accept="image/*" required>
+<label>How many other global gangs are you in besides ours?</label>
+<input type="number" name="Other Global Gangs" min="0" max="50" placeholder="e.g. 0" required>
+<button type="submit">Send Application</button>
+</form>
+</div>
+</main>
+<footer>© FNF - All rights reserved</footer>
+</body>
+</html>
